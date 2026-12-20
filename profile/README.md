@@ -39,32 +39,30 @@ These repositories hold and show finished DevNotes. Contributors rarely work in 
 ## How they fit together
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph write[Writing a DevNote]
     T[devnote-template]
     W[nucleus-workbench]
   end
   subgraph publish[Publishing]
-    A[nucleus-devnote-archive-1]
     L[devnotes-landing]
+    A[nucleus-devnote-archive-1]
   end
   subgraph dist[Distribution]
     D[nucleus-docs]
     C[nucleus-cdk]
     G[DNA]
   end
-  T -->|template files and plugins| A
+  T -->|template, plugins| A
+  W -.->|record| A
   W -->|uses| C
-  W -.->|record, bundled into a DevNote later| A
   L -->|links to| A
   A -.->|open-licensed content| D
-  A -->|cites sequences| G
-  D -->|cites sequences| G
-  S[nucleus-skills] -.->|supports work in| D
-  S -.->|checks constructs in| G
+  A -->|cites| G
+  D -->|cites| G
 ```
 
-Solid arrows are direct dependencies or links. Dashed arrows are conditional or supporting: only DevNotes that are open-licensed feed the docs, and the skills are tooling used alongside the other repositories.
+Solid arrows are direct dependencies or links. Dashed arrows are conditional: only open-licensed DevNote content feeds the docs, and a workbench record reaches the archive once it is bundled into a DevNote.
 
 ## Contributing
 
