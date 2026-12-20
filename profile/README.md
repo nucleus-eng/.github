@@ -8,8 +8,6 @@ Researchers contribute validated work as **DevNotes**. DevNotes become the proto
 
 ## Repositories
 
-A repository is listed if it is public and has had a push in the last 90 days. The list is maintained by hand; last reviewed 2026-12-19.
-
 ### The distribution
 
 | Repository | What it is |
@@ -77,3 +75,5 @@ Start with the [contribute page](https://docs.nucleus.engineering/start/contribu
 ## Licensing
 
 Nucleus content is licensed by type, and the licenses apply across Nucleus repositories even where a repository has no `LICENSE` file. The [license page](https://docs.nucleus.engineering/about/license) is the source of truth.
+
+<sub>Last reviewed 2026-12-19</sub>
