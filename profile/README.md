@@ -6,7 +6,7 @@ Researchers contribute validated work as **DevNotes**. DevNotes become the proto
 
 **Start here:** [Documentation](https://docs.nucleus.engineering) · [How to contribute](https://docs.nucleus.engineering/start/contribute) · [DevNotes](https://devnotes.nucleus.engineering) · [License](https://docs.nucleus.engineering/about/license) · [nucleus.engineering](https://nucleus.engineering)
 
-## Core
+## The distribution
 
 | Repository | What it is |
 |---|---|
@@ -21,13 +21,13 @@ Researchers contribute validated work as **DevNotes**. DevNotes become the proto
 | [devnote-template](https://github.com/nucleus-eng/devnote-template) | The DevNote template files, and the source of the sequence-map and plate-map plugins used across the DevNote repositories |
 | [nucleus-workbench](https://github.com/nucleus-eng/nucleus-workbench) | Nucleus Bench, in early development: an app to design, write, and analyze an experiment and push the record to GitHub |
 
-## Publishing DevNotes
+## Sharing DevNotes
 
-These repositories hold and show finished DevNotes. Contributors rarely work in them directly.
+These repositories hold and show finished DevNotes.
 
 | Repository | What it is |
 |---|---|
-| [nucleus-devnote-archive-1](https://github.com/nucleus-eng/nucleus-devnote-archive-1) | Archive of published DevNotes |
+| [nucleus-devnote-archive-1](https://github.com/nucleus-eng/nucleus-devnote-archive-1) | Archive of shared DevNotes |
 | [devnotes-landing](https://github.com/nucleus-eng/devnotes-landing) | The landing site for DevNotes, [devnotes.nucleus.engineering](https://devnotes.nucleus.engineering) |
 
 ## Working with AI agents
@@ -44,11 +44,11 @@ flowchart TB
     T[devnote-template]
     W[nucleus-workbench]
   end
-  subgraph publish[Publishing]
+  subgraph share[Sharing]
     L[devnotes-landing]
     A[nucleus-devnote-archive-1]
   end
-  subgraph core[Core]
+  subgraph dist[Distribution]
     D[nucleus-docs]
     C[nucleus-cdk]
     G[DNA]
