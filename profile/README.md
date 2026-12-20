@@ -1,12 +1,12 @@
 # Nucleus
 
-Nucleus is an open-source distribution of wetware, software, and documentation to enable collaborative engineering of synthetic cells. It is stewarded by [b.next](https://bnext.bio).
+Nucleus is an open-source platform of wetware, software, and documentation to enable collaborative engineering of synthetic cells. It is stewarded by [b.next](https://bnext.bio).
 
 Researchers contribute validated work as **DevNotes**. DevNotes become the protocols, modules, and cell designs in the documentation. The software here designs and analyzes synthetic cell experiments, and the DNA collection holds the physical parts.
 
 **Start here:** [Documentation](https://docs.nucleus.engineering) · [How to contribute](https://docs.nucleus.engineering/start/contribute) · [DevNotes](https://devnotes.nucleus.engineering) · [License](https://docs.nucleus.engineering/about/license) · [nucleus.engineering](https://nucleus.engineering)
 
-## The distribution
+## Core
 
 | Repository | What it is |
 |---|---|
@@ -48,7 +48,7 @@ flowchart TB
     L[devnotes-landing]
     A[nucleus-devnote-archive-1]
   end
-  subgraph dist[Distribution]
+  subgraph core[Core]
     D[nucleus-docs]
     C[nucleus-cdk]
     G[DNA]
