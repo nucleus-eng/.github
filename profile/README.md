@@ -57,12 +57,12 @@ flowchart TB
   W -.->|record| A
   W -->|uses| C
   L -->|links to| A
-  A -.->|open-licensed content| D
+  A -.->|CERN-OHL-P content| D
   A -->|cites| G
   D -->|cites| G
 ```
 
-Solid arrows are direct dependencies or links. Dashed arrows are conditional: only open-licensed DevNote content feeds the docs, and a workbench record reaches the archive once it is bundled into a DevNote.
+Solid arrows are direct dependencies or links. Dashed arrows are conditional: only DevNote content that is released under CERN-OHL-P-2.0, which covers patents, feeds the docs. The rest stays in the archive under its own license, such as CC-BY-4.0. A workbench record reaches the archive once it is bundled into a DevNote.
 
 ## Contributing
 
