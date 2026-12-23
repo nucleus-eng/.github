@@ -19,6 +19,7 @@ Researchers contribute validated work as **DevNotes**. DevNotes become the proto
 | Repository | What it is |
 |---|---|
 | [devnote-template](https://github.com/nucleus-eng/devnote-template) | The DevNote template files, and the source of the sequence-map and plate-map plugins used across the DevNote repositories |
+| [devnote-typst-template](https://github.com/nucleus-eng/devnote-typst-template) | The Typst template that sets a DevNote as a PDF |
 | [nucleus-workbench](https://github.com/nucleus-eng/nucleus-workbench) | Nucleus Bench, in early development: an app to design, write, and analyze an experiment and push the record to GitHub |
 
 ## Sharing DevNotes
@@ -42,6 +43,7 @@ These repositories hold and show finished DevNotes.
 flowchart TB
   subgraph write[Writing a DevNote]
     T[devnote-template]
+    P[devnote-typst-template]
     W[nucleus-workbench]
   end
   subgraph share[Sharing]
@@ -54,6 +56,7 @@ flowchart TB
     G[DNA]
   end
   T -->|template, plugins| A
+  P -->|PDF| A
   W -.->|record| A
   W -->|uses| C
   L -->|links to| A
@@ -72,4 +75,4 @@ Start with the [contribute page](https://docs.nucleus.engineering/start/contribu
 
 Nucleus content is licensed by type, and the licenses apply across Nucleus repositories even where a repository has no `LICENSE` file. The [license page](https://docs.nucleus.engineering/about/license) is the source of truth.
 
-<sub>Last reviewed 2026-12-19</sub>
+<sub>Last reviewed 2026-12-22</sub>
